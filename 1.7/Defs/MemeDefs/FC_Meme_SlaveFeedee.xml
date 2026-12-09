@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Needs the Ideology DLC: without it this def is skipped. -->
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_SlenderMasters</defName>
+    <label>Slave feedee</label>
+    <description>Everyone in the colony dislikes carrying extra weight, but adores well-fed slaves. The Weight Opinion precept is forced to "hated" and the Feederism precept to "everyone admires well-fed slaves".</description>
+    <iconPath>UI/Memes/FC_SlaveFeeder</iconPath>
+    <groupDef>Misc</groupDef>
+    <exclusionTags>
+      <li>FC_WeightMeme</li>
+    </exclusionTags>
+    <impact>2</impact>
+    <renderOrder>125</renderOrder>
+    <!-- Forces these precepts in every ideoligion that has this meme -->
+    <requireOne>
+      <li>
+        <li>FC_WeightOpinion_HateSlaveFeedee</li>
+      </li>
+      <li>
+        <li>FC_Feederism_AdmiredSlaves</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeCreed->austere</li>
+        <li>memeCreed->masterly</li>
+        <li>memeCreed->lean</li>
+        <li>memeConcept->the lean master</li>
+        <li>memeConcept->the well-fed servant</li>
+        <li>memeAdjective->austere</li>
+        <li>memeAdjective->lean</li>
+        <li>memeHyphenPrefix->master</li>
+        <li>memeHyphenPrefix->lean</li>
+        <li>memeLeaderNoun->master of the house</li>
+        <li>memeLeaderNoun->steward</li>
+        <li>memeLeaderAdjective->austere</li>
+        <li>memeLeaderAdjective->lean</li>
+        <li>memeMoralist->house-speaker</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <li>creation(tag=meme_FC_SlenderMasters)                ->[deity0_name] made the free lean and quick, and made servants to be fed and kept well.</li>
+          <li>episode(uses=1,tag=meme_FC_SlenderMasters)          ->[deity0_name] blesses the household where the masters are lean and the servants are well fed.</li>
+          <li>intro(tag=meme_FC_SlenderMasters)                   ->The first [memberNamePlural] came to the [place_summary] [place_name] to keep their own bodies lean and their servants plump.</li>
+          <li>conflict(tag=meme_FC_SlenderMasters)                ->A rival [foeLeader] mocked the [memberNamePlural] for feeding their servants better than themselves.</li>
+          <li>founderJoin(tag=meme_FC_SlenderMasters)             ->[founderName] ate little and fed the household servants until they were round and content.</li>
+          <li>victory(tag=meme_FC_SlenderMasters)                 ->[founderName] fed the [foeLeader], who could no longer resist, and the [memberNamePlural] were free.</li>
+          <li>setup(tag=meme_FC_SlenderMasters)                   ->In a world of waste, [founderName] chose to eat lightly and let the servants feast.</li>
+          <li>story(uses=1,tag=meme_FC_SlenderMasters)            ->[founderName] taught that the free stay lean and the servants grow full, and that this is the right order of a house.</li>
+          <li>lessonIntro(tag=meme_FC_SlenderMasters)             ->Every day I ate less and fed them more, and I understood that</li>
+          <li>lesson(tag=meme_FC_SlenderMasters)                  ->a well-fed servant is the pride of a lean master</li>
+          <li>lessonReinforcement(tag=meme_FC_SlenderMasters)     ->Keep yourself lean and your servants full, and your house will prosper.</li>
+          <li>archistBasis(tag=meme_FC_SlenderMasters)            ->The archotechs are precise and never waste, and so should their followers be.</li>
+          <li>archistFact(tag=meme_FC_SlenderMasters)             ->The archotechs care for those who serve.</li>
+          <li>archistProphecy(tag=meme_FC_SlenderMasters)         ->[inTheEnd], the archotechs will gather the lean masters and their well-fed servants.</li>
+          <li>animistFact(tag=meme_FC_SlenderMasters)             ->The spirits are drawn to a house that is well kept.</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+  </MemeDef>
+
+</Defs>

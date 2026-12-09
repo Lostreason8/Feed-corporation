@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- FARTING. Logic is in Source/Fart.cs and Source/FartMeal.cs. Needs only RimRound.
+       Chance per level, duration and cloud size are the tables at the top of Fart.cs.
+       Sounds: Sounds/Fart/Fart0..Fart10 (one per weight level), FartLoop, StomachGurgle. -->
+
+  <!-- On the pawn that farts. Shown in the health tab with the remaining time. -->
+  <HediffDef>
+    <defName>FC_Farting</defName>
+    <label>Farting</label>
+    <description>Letting out gas. Slower and a bit distracted.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.75, 0.55, 0.3)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>300~300</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.1</offset></li>
+        </capMods>
+        <statOffsets>
+          <WorkSpeedGlobal>-0.04</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- On everybody inside the gas cloud, as long as they stay in it. Same penalties: moving -10%, work speed -4%. -->
+  <HediffDef>
+    <defName>FC_FartGas</defName>
+    <label>Fart gas</label>
+    <description>Breathing in somebody else's gas. Slower and less productive while in the cloud.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.75, 0.55, 0.3)</defaultLabelColor>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90~90</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li><capacity>Moving</capacity><offset>-0.1</offset></li>
+        </capMods>
+        <statOffsets>
+          <WorkSpeedGlobal>-0.04</WorkSpeedGlobal>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Gradual poisoning from the gas (only with the second setting ON). Never lethal, passes quickly. -->
+  <HediffDef>
+    <defName>FC_FartPoison</defName>
+    <label>Fart gas poisoning</label>
+    <description>Poisoned by thick fart gas. At the worst the pawn faints, but never dies. Passes quickly.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.6, 0.7, 0.2)</defaultLabelColor>
+    <isBad>true</isBad>
+    <tendable>false</tendable>
+    <initialSeverity>0.01</initialSeverity>
+    <maxSeverity>1</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-5</severityPerDay>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>mild</label>
+        <becomeVisible>false</becomeVisible>
+      </li>
+      <li>
+        <label>moderate</label>
+        <minSeverity>0.3</minSeverity>
+        <capMods>
+          <li><capacity>Consciousness</capacity><offset>-0.25</offset></li>
+        </capMods>
+      </li>
+      <li>
+        <label>fainted</label>
+        <minSeverity>0.7</minSeverity>
+        <capMods>
+          <li><capacity>Consciousness</capacity><setMax>0.01</setMax></li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+
+  <!-- Fart sounds. Two weight tiers: Normal = under 1436 kg, Giant = 1436 kg and more.
+       One-shot: 3 random clips Sounds/Fart/Fart_<Tier>_1..3. Gassy meal: the same fart sounds, played often, plus looped Sounds/Fart/Gurgle_<Tier>. -->
+
+  <SoundDef>
+    <defName>FC_Fart_Normal</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Fart_Normal_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Fart_Normal_2</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Fart_Normal_3</clipPath></li>
+        </grains>
+        <volumeRange>30~40</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Fart_Giant</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Fart_Giant_1</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Fart_Giant_2</clipPath></li>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Fart_Giant_3</clipPath></li>
+        </grains>
+        <volumeRange>30~40</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~60</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_StomachGurgle_Normal</defName>
+    <context>MapOnly</context>
+    <sustain>true</sustain>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Gurgle_Normal</clipPath></li>
+        </grains>
+        <volumeRange>70~90</volumeRange>
+        <distRange>5~25</distRange>
+        <sustainLoop>true</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_StomachGurgle_Giant</defName>
+    <context>MapOnly</context>
+    <sustain>true</sustain>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <maxSimultaneous>3</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Fart/Gurgle_Giant</clipPath></li>
+        </grains>
+        <volumeRange>70~90</volumeRange>
+        <distRange>5~45</distRange>
+        <sustainLoop>true</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- THE GASSY MEAL. Eat it by hand (right click -> consume); pawns never choose it for nutrition.
+       Effect: 2 days (120000 ticks) of non-stop farting, looped sound, -4 mood. -->
+  <HediffDef>
+    <defName>FC_FartMeal</defName>
+    <label>Gassy stomach</label>
+    <description>I Can't STOP FARTING!!! The stomach rumbles all the time!</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(0.75, 0.55, 0.3)</defaultLabelColor>
+    <isBad>true</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>120000~120000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="ToxicRimRound.HediffCompProperties_FartMeal">
+        <cloudInterval>120</cloudInterval>
+        <soundMinTicks>90</soundMinTicks>
+        <soundMaxTicks>200</soundMaxTicks>
+      </li>
+    </comps>
+  </HediffDef>
+
+  <ThoughtDef>
+    <defName>FC_FartSmellThought</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_FartSmell</workerClass>
+    <stages>
+      <li>
+        <label>disgusting fart smell</label>
+        <description>This stench is disgusting!</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+      <li>
+        <label>delicious fart smell</label>
+        <description>What a delicious smell!</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>FC_FartMealThought</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_FartMeal</workerClass>
+    <stages>
+      <li>
+        <label>cannot stop farting</label>
+        <description>I cannot stop farting! This is so embarrassing.</description>
+        <baseMoodEffect>-4</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThingDef ParentName="MealBase">
+    <defName>FC_GassyStew</defName>
+    <label>Bulging can of stew</label>
+    <description>Bloated canned stew, better not to eat it...</description>
+    <graphicData>
+      <texPath>Things/Item/FoodFatting/FC_GassyStew</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.7,0.7)</drawSize>
+    </graphicData>
+    <statBases>
+      <MarketValue>90</MarketValue>
+      <WorkToMake>300</WorkToMake>
+      <Nutrition>0.5</Nutrition>
+      <Mass>0.4</Mass>
+    </statBases>
+    <ingestible>
+      <preferability>NeverForNutrition</preferability>
+      <ingestSound>Meal_Eat</ingestSound>
+      <outcomeDoers>
+        <li Class="ToxicRimRound.IngestionOutcomeDoer_FartMeal">
+          <addTicks>120000</addTicks>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+  </ThingDef>
+
+
+
+</Defs>

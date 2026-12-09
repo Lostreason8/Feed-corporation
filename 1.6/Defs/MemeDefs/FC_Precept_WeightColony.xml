@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Mood from the share of slender / plump people in the colony (adult colonists and slaves).
+       Rules are in Source/WeightColony.cs. Slender = 60 kg or less, plump = 65 kg or more.
+       Stage 0 = nobody, 1 = under 50% (but somebody), 2 = 50% to 79%, 3 = 80% to 99%, 4 = everybody. -->
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_SlenderColony</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_Precept_SlenderColony</workerClass>
+    <stages>
+      <li>
+        <label>nobody here is slender</label>
+        <description>Everyone in this colony is fat! What a disgusting sight.</description>
+        <baseMoodEffect>-24</baseMoodEffect>
+      </li>
+      <li>
+        <label>very few slender people</label>
+        <description>Hardly anyone here keeps a slender body. Shameful.</description>
+        <baseMoodEffect>-14</baseMoodEffect>
+      </li>
+      <li>
+        <label>half of the colony is not slender</label>
+        <description>Too many people here have let themselves go.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>mostly slender colony</label>
+        <description>Most of us keep a slender body. Only a few slip.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>everyone is slender</label>
+        <description>Every single one of us is slender and light! This is how it should be.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_ChubbyColony</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_Precept_ChubbyColony</workerClass>
+    <stages>
+      <li>
+        <label>nobody here is plump</label>
+        <description>Everyone in this colony is skinny! What a sad sight.</description>
+        <baseMoodEffect>-24</baseMoodEffect>
+      </li>
+      <li>
+        <label>very few plump people</label>
+        <description>Hardly anyone here has a soft round body. What a pity.</description>
+        <baseMoodEffect>-14</baseMoodEffect>
+      </li>
+      <li>
+        <label>half of the colony is not plump</label>
+        <description>Too many people here are still skinny.</description>
+        <baseMoodEffect>-6</baseMoodEffect>
+      </li>
+      <li>
+        <label>mostly plump colony</label>
+        <description>Most of us are soft and round. Only a few are still thin.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>everyone is plump</label>
+        <description>Every single one of us is soft and round! This is how it should be.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

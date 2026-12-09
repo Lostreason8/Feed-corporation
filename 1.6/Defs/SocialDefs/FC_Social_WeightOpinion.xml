@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- What a pawn thinks of OTHER pawns because of their weight (opinion tab). Needs only RimRound.
+       10 stages = 10 weight steps: 65 kg, 76 kg, 92 kg, 120 kg, 150 kg, 190 kg, 230 kg, 310 kg, 460 kg, 1500 kg.
+       Below 65 kg there is no effect. Logic and the feederism exception are in Source/WeightOpinionOfOthers.cs.
+       Hate/Dislike are NOT applied to people that the pawn's feederism precept admires. -->
+
+  <!-- Pawn that hates weight -->
+  <ThoughtDef>
+    <defName>FC_WeightOfOther_Hate</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_WeightOfOther_Hate</workerClass>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <stages>
+      <li><!-- 65 kg -->
+        <label>a bit chubby, ugh</label>
+        <baseOpinionOffset>-4</baseOpinionOffset>
+      </li>
+      <li><!-- 76 kg -->
+        <label>getting soft and flabby, ew</label>
+        <baseOpinionOffset>-6</baseOpinionOffset>
+      </li>
+      <li><!-- 92 kg -->
+        <label>fat and wobbly, gross</label>
+        <baseOpinionOffset>-9</baseOpinionOffset>
+      </li>
+      <li><!-- 120 kg -->
+        <label>so fat, disgusting</label>
+        <baseOpinionOffset>-12</baseOpinionOffset>
+      </li>
+      <li><!-- 150 kg -->
+        <label>a huge sloppy fatty, yuck</label>
+        <baseOpinionOffset>-16</baseOpinionOffset>
+      </li>
+      <li><!-- 190 kg -->
+        <label>an enormous blob of lard, ugh</label>
+        <baseOpinionOffset>-20</baseOpinionOffset>
+      </li>
+      <li><!-- 230 kg -->
+        <label>looks like a fat pig! ugh!</label>
+        <baseOpinionOffset>-25</baseOpinionOffset>
+      </li>
+      <li><!-- 310 kg -->
+        <label>a gigantic wobbling mountain of grease, revolting</label>
+        <baseOpinionOffset>-30</baseOpinionOffset>
+      </li>
+      <li><!-- 460 kg -->
+        <label>an immense heap of blubber, how vile</label>
+        <baseOpinionOffset>-38</baseOpinionOffset>
+      </li>
+      <li><!-- 1500 kg -->
+        <label>just a useless heap of whale fat, how disgusting!</label>
+        <baseOpinionOffset>-45</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Pawn that dislikes weight -->
+  <ThoughtDef>
+    <defName>FC_WeightOfOther_Dislike</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_WeightOfOther_Dislike</workerClass>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <stages>
+      <li><!-- 65 kg -->
+        <label>a little plump, not my taste</label>
+        <baseOpinionOffset>-2</baseOpinionOffset>
+      </li>
+      <li><!-- 76 kg -->
+        <label>rather soft and round, not great</label>
+        <baseOpinionOffset>-3</baseOpinionOffset>
+      </li>
+      <li><!-- 92 kg -->
+        <label>pretty fat, not nice</label>
+        <baseOpinionOffset>-4</baseOpinionOffset>
+      </li>
+      <li><!-- 120 kg -->
+        <label>quite heavy, I don't like it</label>
+        <baseOpinionOffset>-5</baseOpinionOffset>
+      </li>
+      <li><!-- 150 kg -->
+        <label>very heavy, rather unpleasant</label>
+        <baseOpinionOffset>-7</baseOpinionOffset>
+      </li>
+      <li><!-- 190 kg -->
+        <label>extremely heavy, hard to look at</label>
+        <baseOpinionOffset>-9</baseOpinionOffset>
+      </li>
+      <li><!-- 230 kg -->
+        <label>way too fat, not pleasant</label>
+        <baseOpinionOffset>-11</baseOpinionOffset>
+      </li>
+      <li><!-- 310 kg -->
+        <label>enormously fat, that is too much</label>
+        <baseOpinionOffset>-13</baseOpinionOffset>
+      </li>
+      <li><!-- 460 kg -->
+        <label>unbelievably huge, I don't like it</label>
+        <baseOpinionOffset>-16</baseOpinionOffset>
+      </li>
+      <li><!-- 1500 kg -->
+        <label>a gigantic mass of fat, I can't stand it</label>
+        <baseOpinionOffset>-20</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Pawn that likes weight -->
+  <ThoughtDef>
+    <defName>FC_WeightOfOther_Like</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_WeightOfOther_Like</workerClass>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <stages>
+      <li><!-- 65 kg -->
+        <label>nicely plump</label>
+        <baseOpinionOffset>2</baseOpinionOffset>
+      </li>
+      <li><!-- 76 kg -->
+        <label>soft and cute</label>
+        <baseOpinionOffset>3</baseOpinionOffset>
+      </li>
+      <li><!-- 92 kg -->
+        <label>lovely and round</label>
+        <baseOpinionOffset>4</baseOpinionOffset>
+      </li>
+      <li><!-- 120 kg -->
+        <label>so plump and cuddly</label>
+        <baseOpinionOffset>5</baseOpinionOffset>
+      </li>
+      <li><!-- 150 kg -->
+        <label>wonderfully big</label>
+        <baseOpinionOffset>6</baseOpinionOffset>
+      </li>
+      <li><!-- 190 kg -->
+        <label>delightfully huge</label>
+        <baseOpinionOffset>8</baseOpinionOffset>
+      </li>
+      <li><!-- 230 kg -->
+        <label>magnificently plump</label>
+        <baseOpinionOffset>10</baseOpinionOffset>
+      </li>
+      <li><!-- 310 kg -->
+        <label>a glorious mountain of softness</label>
+        <baseOpinionOffset>12</baseOpinionOffset>
+      </li>
+      <li><!-- 460 kg -->
+        <label>a giant soft wonder</label>
+        <baseOpinionOffset>14</baseOpinionOffset>
+      </li>
+      <li><!-- 1500 kg -->
+        <label>an endless ocean of softness</label>
+        <baseOpinionOffset>16</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Pawn that loves weight -->
+  <ThoughtDef>
+    <defName>FC_WeightOfOther_Love</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_WeightOfOther_Love</workerClass>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <stages>
+      <li><!-- 65 kg -->
+        <label>nicely plump</label>
+        <baseOpinionOffset>3</baseOpinionOffset>
+      </li>
+      <li><!-- 76 kg -->
+        <label>soft and cute</label>
+        <baseOpinionOffset>5</baseOpinionOffset>
+      </li>
+      <li><!-- 92 kg -->
+        <label>lovely and round</label>
+        <baseOpinionOffset>6</baseOpinionOffset>
+      </li>
+      <li><!-- 120 kg -->
+        <label>so plump and cuddly</label>
+        <baseOpinionOffset>8</baseOpinionOffset>
+      </li>
+      <li><!-- 150 kg -->
+        <label>wonderfully big</label>
+        <baseOpinionOffset>9</baseOpinionOffset>
+      </li>
+      <li><!-- 190 kg -->
+        <label>delightfully huge</label>
+        <baseOpinionOffset>12</baseOpinionOffset>
+      </li>
+      <li><!-- 230 kg -->
+        <label>magnificently plump</label>
+        <baseOpinionOffset>15</baseOpinionOffset>
+      </li>
+      <li><!-- 310 kg -->
+        <label>a glorious mountain of softness</label>
+        <baseOpinionOffset>18</baseOpinionOffset>
+      </li>
+      <li><!-- 460 kg -->
+        <label>a giant soft wonder</label>
+        <baseOpinionOffset>21</baseOpinionOffset>
+      </li>
+      <li><!-- 1500 kg -->
+        <label>an endless ocean of softness</label>
+        <baseOpinionOffset>24</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Pawn that is fanatical about weight -->
+  <ThoughtDef>
+    <defName>FC_WeightOfOther_Fanatical</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_WeightOfOther_Fanatical</workerClass>
+    <thoughtClass>Thought_SituationalSocial</thoughtClass>
+    <stages>
+      <li><!-- 65 kg -->
+        <label>nicely plump</label>
+        <baseOpinionOffset>4</baseOpinionOffset>
+      </li>
+      <li><!-- 76 kg -->
+        <label>soft and cute</label>
+        <baseOpinionOffset>6</baseOpinionOffset>
+      </li>
+      <li><!-- 92 kg -->
+        <label>lovely and round</label>
+        <baseOpinionOffset>8</baseOpinionOffset>
+      </li>
+      <li><!-- 120 kg -->
+        <label>so plump and cuddly</label>
+        <baseOpinionOffset>10</baseOpinionOffset>
+      </li>
+      <li><!-- 150 kg -->
+        <label>wonderfully big</label>
+        <baseOpinionOffset>12</baseOpinionOffset>
+      </li>
+      <li><!-- 190 kg -->
+        <label>delightfully huge</label>
+        <baseOpinionOffset>16</baseOpinionOffset>
+      </li>
+      <li><!-- 230 kg -->
+        <label>magnificently plump</label>
+        <baseOpinionOffset>20</baseOpinionOffset>
+      </li>
+      <li><!-- 310 kg -->
+        <label>a glorious mountain of softness</label>
+        <baseOpinionOffset>24</baseOpinionOffset>
+      </li>
+      <li><!-- 460 kg -->
+        <label>a giant soft wonder</label>
+        <baseOpinionOffset>28</baseOpinionOffset>
+      </li>
+      <li><!-- 1500 kg -->
+        <label>an endless ocean of softness</label>
+        <baseOpinionOffset>32</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

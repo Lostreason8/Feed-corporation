@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Blushing after being teased about weight: lasts half a game hour (1250 ticks), then fades.
+       The red cheeks are drawn on the head of the pawn (textures: Textures/Things/Pawn/Blush/FC_Blush_south/east/north.png).
+       It is added in Source/WeightTease.cs when somebody teases the pawn. -->
+  <HediffDef>
+    <defName>FC_Blush</defName>
+    <label>blushing</label>
+    <description>This is so awkward!</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <defaultLabelColor>(1, 0.55, 0.6)</defaultLabelColor>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>1250~1250</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+    </comps>
+    <renderNodeProperties>
+      <li>
+        <debugLabel>Blush</debugLabel>
+        <nodeClass>PawnRenderNode_AttachmentHead</nodeClass>
+        <texPath>Things/Pawn/Blush/FC_Blush</texPath>
+        <shaderTypeDef>Transparent</shaderTypeDef>
+        <colorType>Custom</colorType>
+        <color>(1, 1, 1, 1)</color>
+        <parentTagDef>Head</parentTagDef>
+        <baseLayer>52</baseLayer>
+      </li>
+    </renderNodeProperties>
+  </HediffDef>
+
+</Defs>

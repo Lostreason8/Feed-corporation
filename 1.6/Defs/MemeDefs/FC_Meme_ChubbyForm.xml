@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Needs the Ideology DLC: without it this def is skipped. -->
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_RoundForm</defName>
+    <label>Chubby form</label>
+    <description>The body should be soft and round. Followers love carrying extra weight (the Weight Opinion precept is forced to Love), and see fullness as a virtue.</description>
+    <iconPath>UI/Memes/FC_FatBody</iconPath>
+    <groupDef>Misc</groupDef>
+    <exclusionTags>
+      <li>FC_WeightMeme</li>
+    </exclusionTags>
+    <impact>1</impact>
+    <renderOrder>122</renderOrder>
+    <!-- Forces this precept in every ideoligion that has this meme -->
+    <requireOne>
+      <li>
+        <li>FC_WeightOpinion_Love</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeCreed->plump</li>
+        <li>memeCreed->round</li>
+        <li>memeCreed->soft</li>
+        <li>memeConcept->roundness</li>
+        <li>memeConcept->the full figure</li>
+        <li>memeAdjective->round</li>
+        <li>memeAdjective->plump</li>
+        <li>memeHyphenPrefix->round</li>
+        <li>memeHyphenPrefix->soft</li>
+        <li>memeLeaderNoun->keeper of the curve</li>
+        <li>memeLeaderNoun->feeder</li>
+        <li>memeLeaderAdjective->round</li>
+        <li>memeLeaderAdjective->plump</li>
+        <li>memeMoralist->curve-speaker</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <li>creation(tag=meme_FC_RoundForm)        ->[deity0_name] made all living things soft and warm, so that they may rest, laugh and feast.</li>
+          <li>episode(uses=1,tag=meme_FC_RoundForm)  ->[deity0_name] smiles upon those who are well fed and round, and turns away from the starving.</li>
+          <li>intro(tag=meme_FC_RoundForm)           ->The first [memberNamePlural] came to the [place_summary] [place_name] to eat well and let their bodies grow round.</li>
+          <li>conflict(tag=meme_FC_RoundForm)        ->A bony [foeLeader] mocked the [memberNamePlural] for their soft bodies.</li>
+          <li>founderJoin(tag=meme_FC_RoundForm)     ->[founderName] was the roundest of all, and taught the way of the full figure.</li>
+          <li>victory(tag=meme_FC_RoundForm)         ->[founderName] fed the [foeLeader], who could no longer resist, and the [memberNamePlural] were free.</li>
+          <li>setup(tag=meme_FC_RoundForm)           ->In a world that starves, [founderName] chose to feast and let the body grow.</li>
+          <li>story(uses=1,tag=meme_FC_RoundForm)    ->[founderName] taught that a full body is a happy body, and that plenty is strength.</li>
+          <li>lessonIntro(tag=meme_FC_RoundForm)         ->Every day I felt fuller, and I understood that</li>
+          <li>lesson(tag=meme_FC_RoundForm)              ->the body is a home that should be filled with warmth</li>
+          <li>lessonReinforcement(tag=meme_FC_RoundForm) ->Keep your form round, and your spirit will follow.</li>
+          <li>archistBasis(tag=meme_FC_RoundForm)    ->The archotechs grow without limit, and so should their followers.</li>
+          <li>archistFact(tag=meme_FC_RoundForm)     ->The archotechs never refuse more.</li>
+          <li>archistProphecy(tag=meme_FC_RoundForm) ->[inTheEnd], the archotechs will embrace the full ones.</li>
+          <li>animistFact(tag=meme_FC_RoundForm)     ->The spirits are drawn to the warm and plentiful.</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+  </MemeDef>
+
+</Defs>

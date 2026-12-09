@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Weight teasing between pawns (social interactions). Needs only RimRound (no DLC).
+       Who teases whom and the effects are in Source/WeightTease.cs.
+       Variants: from 65 kg a random one of 6 variants is used for each type (cruel / fond).
+       Each variant has its own symbol texture (Textures/Things/Mote/SpeechSymbols/WeightOpinion/{HateWeight,LoveWeight}/
+       FC_HateFatPokeN.png / FC_LoveFatPokeN.png, N = 1..6) and its own sound (Sounds/Society/HatePokeN.wav / LovePokeN.wav).
+       The sound of a variant is the SoundDef named "FC_Sound_" + the defName of the interaction. -->
+
+  <!-- Cruel teasing (haters): 6 variants -->
+  <InteractionDef>
+    <defName>FC_TeaseFatCruel1</defName>
+    <label>mock weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatCruel</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/HateWeight/FC_HateFatPoke</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] poked [RECIPIENT_nameDef]'s flab and sneered about the extra weight.</li>
+        <li>r_logentry->[INITIATOR_nameDef] mocked [RECIPIENT_nameDef] for getting so fat.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatCruel2</defName>
+    <label>mock weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatCruel</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/HateWeight/FC_HateFatCrumple2</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] squished [RECIPIENT_nameDef]'s flab and sneered about the extra weight.</li>
+        <li>r_logentry->[INITIATOR_nameDef] mocked [RECIPIENT_nameDef] for getting so fat.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatCruel3</defName>
+    <label>mock weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatCruel</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/HateWeight/FC_HateFatFace</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] squished [RECIPIENT_nameDef]'s flab and sneered about the extra weight.</li>
+        <li>r_logentry->[INITIATOR_nameDef] mocked [RECIPIENT_nameDef] for getting so fat.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatCruel4</defName>
+    <label>mock weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatCruel</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/HateWeight/FC_HateFatPig</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] Insults [RECIPIENT_nameDef]'s looks like a pig.</li>
+        <li>r_logentry->[INITIATOR_nameDef] mocked [RECIPIENT_nameDef] for getting so fat.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatCruel5</defName>
+    <label>mock weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatCruel</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/HateWeight/FC_HateFatSlap</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] spanked [RECIPIENT_nameDef]'s flab and sneered about the extra weight.</li>
+        <li>r_logentry->[INITIATOR_nameDef] mocked [RECIPIENT_nameDef] for getting so fat.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatCruel6</defName>
+    <label>mock weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatCruel</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/HateWeight/FC_HateFatCrumple</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] squished [RECIPIENT_nameDef]'s flab and sneered about the extra weight.</li>
+        <li>r_logentry->[INITIATOR_nameDef] mocked [RECIPIENT_nameDef] for getting so fat.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <!-- Fond teasing (lovers): 6 variants -->
+  <InteractionDef>
+    <defName>FC_TeaseFatFond1</defName>
+    <label>tease about weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatFond</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/LoveWeight/FC_LoveFatCrumple</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] playfully squished [RECIPIENT_nameDef]'s soft belly.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about those plump curves.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatFond2</defName>
+    <label>tease about weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatFond</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/LoveWeight/FC_LoveFatCrumple2</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] playfully squished [RECIPIENT_nameDef]'s soft belly.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about those plump curves.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatFond3</defName>
+    <label>tease about weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatFond</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/LoveWeight/FC_LoveFatFace</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] playfully squished [RECIPIENT_nameDef]'s soft face.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about those plump curves.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatFond4</defName>
+    <label>tease about weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatFond</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/LoveWeight/FC_LoveFatPig</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] playfully teased [RECIPIENT_nameDef]'s looks like a pig.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about those plump curves.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatFond5</defName>
+    <label>tease about weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatFond</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/LoveWeight/FC_LoveFatPoke</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] playfully poked [RECIPIENT_nameDef]'s soft belly.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about those plump curves.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <InteractionDef>
+    <defName>FC_TeaseFatFond6</defName>
+    <label>tease about weight</label>
+    <workerClass>ToxicRimRound.InteractionWorker_TeaseFatFond</workerClass>
+    <symbol>Things/Mote/SpeechSymbols/WeightOpinion/LoveWeight/FC_LoveFatSlap</symbol>
+    <logRulesInitiator>
+      <rulesStrings>
+        <li>r_logentry->[INITIATOR_nameDef] playfully Spanked [RECIPIENT_nameDef]'s fatass.</li>
+        <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about those plump curves.</li>
+      </rulesStrings>
+    </logRulesInitiator>
+  </InteractionDef>
+
+  <!-- Sounds, one per variant -->
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatCruel1</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/HateFatPoke</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatCruel2</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/HateFatCrumple2</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatCruel3</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/HateFatFace</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatCruel5</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/HateFatSlap</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatCruel6</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/HateFatCrumple</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatFond1</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/LoveFatCrumple</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatFond2</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/LoveFatCrumple2</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatFond3</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/LoveFatFace</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatFond5</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/LoveFatPoke</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <SoundDef>
+    <defName>FC_Sound_FC_TeaseFatFond6</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>2</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip"><clipPath>Society/LoveFatSlap</clipPath></li>
+        </grains>
+        <volumeRange>70~95</volumeRange>
+        <pitchRange>0.95~1.05</pitchRange>
+        <distRange>5~35</distRange>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+  <!-- Mood effect on the person who was teased. Lasts 1 day.
+       Stage 0: cruel, target hates/dislikes/is neutral  | 1: cruel, target likes weight
+       Stage 2: fond, target hates/dislikes weight       | 3: fond, target is neutral
+       Stage 4: fond, target likes weight -->
+  <ThoughtDef>
+    <defName>FC_WeightTeaseMood</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1</durationDays>
+    <stackLimit>5</stackLimit>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>mocked for my weight</label>
+        <description>Someone poked my fat and sneered at me. How humiliating.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+      <li>
+        <label>mocked for my weight</label>
+        <description>Someone sneered at my weight. I like my curves, but that was rude.</description>
+        <baseMoodEffect>-1</baseMoodEffect>
+      </li>
+      <li>
+        <label>teased about my weight</label>
+        <description>Someone poked my fat and teased me. I hate it when people do that.</description>
+        <baseMoodEffect>-3</baseMoodEffect>
+      </li>
+      <li>
+        <label>teased about my weight</label>
+        <description>Someone poked my fat and teased me. I would rather they did not.</description>
+        <baseMoodEffect>-1</baseMoodEffect>
+      </li>
+      <li>
+        <label>teased about my weight</label>
+        <description>Someone playfully poked my soft belly. It feels nice to be noticed.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Opinion effect: what the teased person thinks of the one who teased. Lasts 1 day. Same stages as above. -->
+  <ThoughtDef>
+    <defName>FC_WeightTeaseOpinion</defName>
+    <thoughtClass>Thought_MemorySocial</thoughtClass>
+    <durationDays>1</durationDays>
+    <stackLimit>20</stackLimit>
+    <stackLimitForSameOtherPawn>3</stackLimitForSameOtherPawn>
+    <stages>
+      <li>
+        <label>mocked my weight</label>
+        <baseOpinionOffset>-8</baseOpinionOffset>
+      </li>
+      <li>
+        <label>mocked my weight</label>
+        <baseOpinionOffset>-3</baseOpinionOffset>
+      </li>
+      <li>
+        <label>teased my weight</label>
+        <baseOpinionOffset>-6</baseOpinionOffset>
+      </li>
+      <li>
+        <label>teased my weight</label>
+        <baseOpinionOffset>-2</baseOpinionOffset>
+      </li>
+      <li>
+        <label>teased my weight</label>
+        <baseOpinionOffset>6</baseOpinionOffset>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Pleasure of the person who fondly teases someone about weight (lovers of weight). +2 mood for 1 day,
+       each tease adds another +2 (up to stackLimit). -->
+  <ThoughtDef>
+    <defName>FC_EnjoyedTeasingFat</defName>
+    <thoughtClass>Thought_Memory</thoughtClass>
+    <durationDays>1</durationDays>
+    <stackLimit>10</stackLimit>
+    <stackedEffectMultiplier>1</stackedEffectMultiplier>
+    <stages>
+      <li>
+        <label>enjoyed teasing about weight</label>
+        <description>What fun it is to tease fat piglets, so soft, it's so much fun!</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

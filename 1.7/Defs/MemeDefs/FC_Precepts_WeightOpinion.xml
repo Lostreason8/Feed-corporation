@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- A new issue for the Ideology DLC: what followers think about body weight (RimRound weight opinion). -->
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion</defName>
+    <label>weight opinion</label>
+    <iconPath>UI/Memes/FC_WeightOpinion</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_Hate</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: hated</label>
+    <description>Having a fat waist is humiliating and disgusting!\n\nMood from the share of slender people (60 kg or less) in the colony:\n  Nobody: -24\n  Under 50%: -14\n  50% to 79%: -6\n  80% to 99%: +6\n  Everybody: +12</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <displayOrderInImpact>10</displayOrderInImpact>
+    <!-- Only the ideoligion with the "Slender form" meme can have this precept -->
+    <requiredMemes>
+      <li>FC_SlenderForm</li>
+    </requiredMemes>
+    <!-- Mood from the share of slender people in the colony, see FC_Precept_WeightColony.xml -->
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>FC_SlenderColony</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <!-- Same rule as "weight: hated", but only for the "Slave feedee" meme (it forces this precept). No colony mood. -->
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_HateSlaveFeedee</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: hated (slave feedee)</label>
+    <description>Having a fat waist is humiliating and disgusting! Only well-fed slaves are admired.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>15</displayOrderInIssue>
+    <displayOrderInImpact>15</displayOrderInImpact>
+    <requiredMemes>
+      <li>FC_SlenderMasters</li>
+    </requiredMemes>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_Love</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: loved</label>
+    <description>It's nice to be a soft, plump pigy~\n\nMood from the share of plump people (65 kg or more) in the colony:\n  Nobody: -24\n  Under 50%: -14\n  50% to 79%: -6\n  80% to 99%: +6\n  Everybody: +12</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <displayOrderInImpact>20</displayOrderInImpact>
+    <!-- Only the ideoligion with the "Chubby form" meme can have this precept -->
+    <requiredMemes>
+      <li>FC_RoundForm</li>
+    </requiredMemes>
+    <!-- Mood from the share of plump people in the colony, see FC_Precept_WeightColony.xml -->
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>FC_ChubbyColony</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_HateWomen</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: women hate it</label>
+    <description>Women of this ideoligion find extra weight humiliating (Hate or Dislike). Men are not affected.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>30</displayOrderInIssue>
+    <displayOrderInImpact>30</displayOrderInImpact>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_HateMen</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: men hate it</label>
+    <description>Men of this ideoligion find extra weight humiliating (Hate or Dislike). Women are not affected.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>40</displayOrderInIssue>
+    <displayOrderInImpact>40</displayOrderInImpact>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_LoveWomen</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: women love it</label>
+    <description>Women of this ideoligion love soft, round bodies (Like or Love, rarely Fanatical). Men are not affected.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>50</displayOrderInIssue>
+    <displayOrderInImpact>50</displayOrderInImpact>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_LoveMen</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: men love it</label>
+    <description>Men of this ideoligion love soft, round bodies (Like or Love, rarely Fanatical). Women are not affected.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>60</displayOrderInIssue>
+    <displayOrderInImpact>60</displayOrderInImpact>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_MenLoveWomenHate</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: men love it, women hate it</label>
+    <description>Men love soft, round bodies (Like or Love, rarely Fanatical), while women find extra weight humiliating (Hate or Dislike).</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>70</displayOrderInIssue>
+    <displayOrderInImpact>70</displayOrderInImpact>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_WeightOpinion_WomenLoveMenHate</defName>
+    <issue>FC_WeightOpinion</issue>
+    <label>weight: women love it, men hate it</label>
+    <description>Women love soft, round bodies (Like or Love, rarely Fanatical), while men find extra weight humiliating (Hate or Dislike).</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>80</displayOrderInIssue>
+    <displayOrderInImpact>80</displayOrderInImpact>
+  </PreceptDef>
+
+</Defs>
