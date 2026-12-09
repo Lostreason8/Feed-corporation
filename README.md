@@ -16,10 +16,7 @@
       <li>In the Sweet Biome, you'll be able to eat sweet wood and sugar blocks.</li>
       <li>You'll also encounter enemies like the Pancake Monster, Cake Monster, Tentacle Worm, and Rose Slime. They're aggressive and will happily feed you if you get too close!</li>
       <li>There's also a Chocolate Rain that will fill the pawns' bellies with chocolate.</li>
-<<<<<<< HEAD
       <li>You will encounter fat losers who have grown fat in this biome.</li>
-=======
->>>>>>> bee1238ac7574bff7bf0cf820168f56c60d8f4a0
     </ul>
   </ul>
   <br>
@@ -30,10 +27,7 @@
     <li>Blueberry, after eating a colonist swells up like a blueberry, it can be found in sealed lockers, safes (complexes, bunkers, etc.) drop chance 5%.</li>
     <li>Pig Pill: After consumption, colonists will grow pig ears and a pig nose, gain extra pounds, and acquire genes that promote rapid weight gain. This item can only be obtained through trade.</li>
     <li>7 New calorie-dense foods.</li>
-<<<<<<< HEAD
     <li>Bulging can of stew, If you eat it, the pawn will fart non-stop for 2 days in a row! Can be found from merchants with a small chance</li>
-=======
->>>>>>> bee1238ac7574bff7bf0cf820168f56c60d8f4a0
   </ul>
   <br>
 
@@ -44,10 +38,7 @@
     <li>Yes they are the same.</li>
   </ul>
   <br>
-<<<<<<< HEAD
 
-=======
->>>>>>> bee1238ac7574bff7bf0cf820168f56c60d8f4a0
   <li>Settings mod</li>
   <ul>
     <li>Transforms the damage of toxins into an increase in excess weight.</li>
@@ -57,7 +48,6 @@
     <li>Removes temporary weight gain (if a colonist gains extra pounds from special weight-increasing weapons, they will remain).</li>
     <li>Allows colonists to eat mechanoid waste, but with a -20 debuff to the colonist's mood</li>
     <li>Food monsters will attack your neutral/allied colonists.</li>
-<<<<<<< HEAD
     <li>Turns on the mechanics of pawns farting</li>
     <ul>
       <li>Makes farting toxic but not fatal</li>
@@ -89,10 +79,7 @@
     <li>The fatter the pawn, the more likely it is to fart, and it is necessary that the stomach is full of food, and not less than 1436 kg will make loud farting sounds, which is why they are embarrassed</li>
     <li>Farting is initially disabled, it can be enabled in the mod settings (since many people don't like it)</li>
   </ul>
-=======
-  </ul>
 </ul>
->>>>>>> bee1238ac7574bff7bf0cf820168f56c60d8f4a0
 
 # Needed for mod
 
