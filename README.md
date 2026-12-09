@@ -75,7 +75,7 @@
   <br>
 
   <li>Fart</li>
-  </ul>
+  <ul>
     <li>The fatter the pawn, the more likely it is to fart, and it is necessary that the stomach is full of food, and not less than 1436 kg will make loud farting sounds, which is why they are embarrassed</li>
     <li>Farting is initially disabled, it can be enabled in the mod settings (since many people don't like it)</li>
   </ul>
