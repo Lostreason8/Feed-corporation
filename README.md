@@ -86,7 +86,7 @@
 
 <ul>
   <li>You need the latest version of the RimRound mod: https://github.com/Niwatori401/RimRound/tree/1.6-beta</li>
-  <li>Honestly, I didn't look into the DLS dependency. Just in case, buy them all together.</li>
+  <li>Honestly, I didn't look into the DLCs dependency. Just in case, buy them all together.</li>
   <li>If you are unfamiliar with installing manual mods please follow the instructions here: https://rimworldwiki.com/wiki/Installing_mods</li>
 </ul>
 
