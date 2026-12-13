@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Right-click order "Tease <name> about weight". Logic is in Source/TeaseOrder.cs -->
+  <JobDef>
+    <defName>FC_TeaseFatJob</defName>
+    <driverClass>ToxicRimRound.JobDriver_TeaseFat</driverClass>
+    <reportString>teasing TargetA about weight.</reportString>
+    <allowOpportunisticPrefix>false</allowOpportunisticPrefix>
+  </JobDef>
+
+</Defs>

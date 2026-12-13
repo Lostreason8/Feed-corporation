@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Minor mental break "weight rage": about 4 hours (9000-11000 ticks) of mocking everybody who weighs 65 kg or more.
+       Only for pawns that hate/dislike weight. Logic is in Source/TeaseBreak.cs.
+       Change the duration with minTicksBeforeRecovery / maxTicksBeforeRecovery (2500 ticks = 1 hour).
+       Change how often it happens with baseCommonality of the break (bigger = more often among minor breaks). -->
+  <MentalBreakDef>
+    <defName>FC_WeightRageBreak</defName>
+    <mentalState>FC_WeightRage</mentalState>
+    <baseCommonality>1</baseCommonality>
+    <intensity>Minor</intensity>
+  </MentalBreakDef>
+
+  <MentalStateDef ParentName="BaseMentalState">
+    <defName>FC_WeightRage</defName>
+    <workerClass>ToxicRimRound.MentalStateWorker_WeightRage</workerClass>
+    <label>weight rage</label>
+    <category>Misc</category>
+    <minTicksBeforeRecovery>9000</minTicksBeforeRecovery>
+    <maxTicksBeforeRecovery>11000</maxTicksBeforeRecovery>
+    <recoveryMtbDays>1000</recoveryMtbDays>
+    <nameColor>(0.9, 0.5, 0.5)</nameColor>
+    <beginLetterLabel>weight rage</beginLetterLabel>
+    <beginLetter>{0} is having a nervous breakdown and mocks everybody who is overweight.</beginLetter>
+    <beginLetterDef>NegativeEvent</beginLetterDef>
+    <recoveryMessage>{0} has calmed down and no longer mocks everybody's weight.</recoveryMessage>
+    <baseInspectLine>Mental state: Weight rage</baseInspectLine>
+    <prisonersCanDo>true</prisonersCanDo>
+    <slavesCanDo>true</slavesCanDo>
+  </MentalStateDef>
+
+  <ThinkTreeDef>
+    <defName>FC_WeightRageThinkTree</defName>
+    <insertTag>Humanlike_PostMentalState</insertTag>
+    <thinkRoot Class="ThinkNode_ConditionalMentalState">
+      <state>FC_WeightRage</state>
+      <subNodes>
+        <li Class="ToxicRimRound.JobGiver_WeightRageTease" />
+        <li Class="JobGiver_WanderColony" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+</Defs>

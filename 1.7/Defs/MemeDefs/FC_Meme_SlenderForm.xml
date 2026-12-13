@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Needs the Ideology DLC: without it this def is skipped. -->
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_SlenderForm</defName>
+    <label>Slender form</label>
+    <description>The body should be light and slender. Followers dislike or even hate carrying extra weight (the Weight Opinion precept is forced to Hate), and see thinness as a virtue.</description>
+    <iconPath>UI/Memes/FC_FitBody</iconPath>
+    <groupDef>Misc</groupDef>
+    <exclusionTags>
+      <li>FC_WeightMeme</li>
+    </exclusionTags>
+    <impact>1</impact>
+    <renderOrder>121</renderOrder>
+    <!-- Forces this precept in every ideoligion that has this meme -->
+    <requireOne>
+      <li>
+        <li>FC_WeightOpinion_Hate</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeCreed->slender</li>
+        <li>memeCreed->lean</li>
+        <li>memeCreed->svelte</li>
+        <li>memeConcept->slenderness</li>
+        <li>memeConcept->the narrow frame</li>
+        <li>memeAdjective->slender</li>
+        <li>memeAdjective->lean</li>
+        <li>memeHyphenPrefix->slim</li>
+        <li>memeHyphenPrefix->lean</li>
+        <li>memeLeaderNoun->keeper of the form</li>
+        <li>memeLeaderNoun->slimmer</li>
+        <li>memeLeaderAdjective->slender</li>
+        <li>memeLeaderAdjective->lean</li>
+        <li>memeMoralist->form-speaker</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <li>creation(tag=meme_FC_SlenderForm)        ->[deity0_name] made all living things light, so that they may rise, run and dance.</li>
+          <li>episode(uses=1,tag=meme_FC_SlenderForm)  ->[deity0_name] despises the heavy and the idle, and favors those who keep a slender frame.</li>
+          <li>intro(tag=meme_FC_SlenderForm)           ->The first [memberNamePlural] came to the [place_summary] [place_name] to live lightly and keep their bodies slender.</li>
+          <li>conflict(tag=meme_FC_SlenderForm)        ->A gluttonous [foeLeader] mocked the [memberNamePlural] for their thin bodies.</li>
+          <li>founderJoin(tag=meme_FC_SlenderForm)     ->[founderName] was the slimmest of all, and learned the way of the slender form.</li>
+          <li>victory(tag=meme_FC_SlenderForm)         ->[founderName] outran the [foeLeader], who could no longer keep up, and the [memberNamePlural] were free.</li>
+          <li>setup(tag=meme_FC_SlenderForm)           ->In a world that eats without end, [founderName] chose to eat with care and keep the body light.</li>
+          <li>story(uses=1,tag=meme_FC_SlenderForm)    ->[founderName] taught that a light body is a free body, and that restraint is strength.</li>
+          <li>lessonIntro(tag=meme_FC_SlenderForm)         ->Every day I felt lighter, and I understood that</li>
+          <li>lesson(tag=meme_FC_SlenderForm)              ->the body is a vessel that should never be weighed down</li>
+          <li>lessonReinforcement(tag=meme_FC_SlenderForm) ->Keep your form slender, and your spirit will follow.</li>
+          <li>archistBasis(tag=meme_FC_SlenderForm)    ->The archotechs are light and precise, and so should their followers be.</li>
+          <li>archistFact(tag=meme_FC_SlenderForm)     ->The archotechs never carry anything that they do not need.</li>
+          <li>archistProphecy(tag=meme_FC_SlenderForm) ->[inTheEnd], the archotechs will take only the light ones into their embrace.</li>
+          <li>animistFact(tag=meme_FC_SlenderForm)     ->The spirits are drawn to the light and graceful.</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+  </MemeDef>
+
+</Defs>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Needs the Ideology DLC: without it this def is skipped. -->
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_MaidenFeeders</defName>
+    <label>Women feeders</label>
+    <description>Women dislike carrying extra weight themselves, but adore well-fed Boys. The Weight Opinion precept is forced to "women hate it" and the Feederism precept to "women admire well-fed Boys".</description>
+    <iconPath>UI/Memes/FC_FemFeeder</iconPath>
+    <groupDef>Misc</groupDef>
+    <exclusionTags>
+      <li>FC_WeightMeme</li>
+    </exclusionTags>
+    <impact>2</impact>
+    <renderOrder>123</renderOrder>
+    <!-- Forces this precept in every ideoligion that has this meme -->
+    <requireOne>
+      <li>
+        <li>FC_WeightOpinion_HateWomen</li>
+      </li>
+      <li>
+        <li>FC_Feederism_Admired</li>
+      </li>
+    </requireOne>
+    <generalRules>
+      <rulesStrings>
+        <li>memeCreed->maidenly</li>
+        <li>memeCreed->graceful</li>
+        <li>memeCreed->devoted</li>
+        <li>memeConcept->the slender maiden</li>
+        <li>memeConcept->the well-fed husband</li>
+        <li>memeAdjective->graceful</li>
+        <li>memeAdjective->devoted</li>
+        <li>memeHyphenPrefix->maiden</li>
+        <li>memeHyphenPrefix->feeder</li>
+        <li>memeLeaderNoun->mother of the table</li>
+        <li>memeLeaderNoun->matron</li>
+        <li>memeLeaderAdjective->graceful</li>
+        <li>memeLeaderAdjective->devoted</li>
+        <li>memeMoralist->table-speaker</li>
+      </rulesStrings>
+    </generalRules>
+    <descriptionMaker>
+      <rules>
+        <rulesStrings>
+          <li>creation(tag=meme_FC_MaidenFeeders)        ->[deity0_name] made woman slender and graceful, and gave her the joy of feeding the man she loves.</li>
+          <li>episode(uses=1,tag=meme_FC_MaidenFeeders)  ->[deity0_name] blesses the woman who keeps her figure light and her husband well fed.</li>
+          <li>intro(tag=meme_FC_MaidenFeeders)           ->The first [memberNamePlural] came to the [place_summary] [place_name] to keep a full table for their men.</li>
+          <li>conflict(tag=meme_FC_MaidenFeeders)        ->A hungry [foeLeader] mocked the [memberNamePlural] for the round bellies of their men.</li>
+          <li>founderJoin(tag=meme_FC_MaidenFeeders)     ->[founderName] fed her husband until he was the biggest man in the land.</li>
+          <li>victory(tag=meme_FC_MaidenFeeders)         ->[founderName] fed the [foeLeader] until he could no longer stand, and the [memberNamePlural] were free.</li>
+          <li>setup(tag=meme_FC_MaidenFeeders)           ->In a world of hunger, [founderName] chose to set a full table for those she loved.</li>
+          <li>story(uses=1,tag=meme_FC_MaidenFeeders)    ->[founderName] taught that a woman is graceful and a man is well fed, and that this is how love is shown.</li>
+          <li>lessonIntro(tag=meme_FC_MaidenFeeders)         ->Every day I fed him a little more, and I understood that</li>
+          <li>lesson(tag=meme_FC_MaidenFeeders)              ->a full table is the highest form of care</li>
+          <li>lessonReinforcement(tag=meme_FC_MaidenFeeders) ->Keep your figure light and your husband round, and your home will be happy.</li>
+          <li>archistBasis(tag=meme_FC_MaidenFeeders)    ->The archotechs give without limit, and so should the women who follow them.</li>
+          <li>archistFact(tag=meme_FC_MaidenFeeders)     ->The archotechs always offer more.</li>
+          <li>archistProphecy(tag=meme_FC_MaidenFeeders) ->[inTheEnd], the archotechs will gather the well-fed and those who fed them.</li>
+          <li>animistFact(tag=meme_FC_MaidenFeeders)     ->The spirits are drawn to the warm hearth and the full table.</li>
+        </rulesStrings>
+      </rules>
+    </descriptionMaker>
+  </MemeDef>
+
+</Defs>

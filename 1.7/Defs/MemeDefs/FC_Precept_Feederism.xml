@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Needs the Ideology DLC: without it these defs are skipped. -->
+  <IssueDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism</defName>
+    <label>Feederism</label>
+    <iconPath>UI/Memes/FC_FeederPrinciple</iconPath>
+  </IssueDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_Admired</defName>
+    <issue>FC_Feederism</issue>
+    <label>feederism: women feeders</label>
+    <description>Women of this ideoligion admire well-fed boys. Every well-fed boys or male slave in the colony adds to their mood (plump +1, fat +2, huge +3, whale-sized +6). A colony without a single well-fed boys makes them unhappy.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>10</displayOrderInIssue>
+    <displayOrderInImpact>110</displayOrderInImpact>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>FC_Feederism_FatMen</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_AdmiredMen</defName>
+    <issue>FC_Feederism</issue>
+    <label>feederism: Boys feeders</label>
+    <description>boys of this ideoligion admire well-fed women. Every well-fed woman or female slave in the colony adds to their mood (plump +1, fat +2, huge +3, whale-sized +6). A colony without a single well-fed woman makes them unhappy.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>15</displayOrderInIssue>
+    <displayOrderInImpact>112</displayOrderInImpact>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>FC_Feederism_FatWomen</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_AdmiredSlaves</defName>
+    <issue>FC_Feederism</issue>
+    <label>feederism: slaves feedee</label>
+    <description>Everyone in this ideoligion, regardless of sex, admires well-fed slaves, and slaves of any sex are the target of fattening. Every well-fed slave of the colony adds to their mood (plump +1, fat +2, huge +3, whale-sized +6). A colony without a single well-fed slave makes them unhappy.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>17</displayOrderInIssue>
+    <displayOrderInImpact>113</displayOrderInImpact>
+    <comps>
+      <li Class="PreceptComp_SituationalThought">
+        <thought>FC_Feederism_FatSlaves</thought>
+      </li>
+    </comps>
+  </PreceptDef>
+
+  <!-- Needed so that an ideoligion can choose not to care about this -->
+  <PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_Indifferent</defName>
+    <issue>FC_Feederism</issue>
+    <label>feederism: indifferent</label>
+    <description>Followers do not care how heavy the men of the colony are.</description>
+    <impact>Low</impact>
+    <displayOrderInIssue>20</displayOrderInIssue>
+    <displayOrderInImpact>111</displayOrderInImpact>
+  </PreceptDef>
+
+  <!-- Stage 0 = no man of 70 kg or more (-5). Stage N = the sum of the points of all men (+N), up to +60. -->
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_FatMen</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_Precept_Feederism</workerClass>
+    <stages>
+      <li>
+        <label>no well-fed men in the colony</label>
+        <description>There are no chubby boys. What a pity...</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed men in the colony</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>9</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>11</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>13</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>14</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>15</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>16</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>17</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>18</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>19</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>20</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>21</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>22</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>23</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>24</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>25</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>26</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>27</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>28</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>29</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>30</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>31</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>32</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>33</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>34</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>35</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>36</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>37</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>38</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>39</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>40</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>41</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>42</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>43</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>44</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>45</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>46</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>47</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>48</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>49</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>51</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>52</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>53</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>54</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>55</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>56</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>57</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>58</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>59</baseMoodEffect>
+      </li>
+      <li>
+        <label>Fattened-up boys</label>
+        <description>It's nice to see boys' chubby figures!</description>
+        <baseMoodEffect>60</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Stage 0 = no slave of 70 kg or more (-5). Stage N = the sum of the points of all slaves (+N), up to +60. -->
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_FatSlaves</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_Precept_FeederismSlaves</workerClass>
+    <stages>
+      <li>
+        <label>no well-fed slaves in the colony</label>
+        <description>There are no plump slaves here. What a pity.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>9</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>11</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>13</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>14</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>15</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>16</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>17</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>18</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>19</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>20</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>21</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>22</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>23</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>24</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>25</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>26</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>27</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>28</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>29</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>30</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>31</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>32</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>33</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>34</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>35</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>36</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>37</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>38</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>39</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>40</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>41</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>42</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>43</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>44</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>45</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>46</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>47</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>48</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>49</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>51</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>52</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>53</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>54</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>55</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>56</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>57</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>58</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>59</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed slaves in the colony</label>
+        <description>There are well-fed slaves in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>60</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <!-- Stage 0 = no woman of 70 kg or more (-5). Stage N = the sum of the points of all women (+N), up to +60. -->
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+    <defName>FC_Feederism_FatWomen</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_Precept_FeederismMen</workerClass>
+    <stages>
+      <li>
+        <label>no well-fed women in the colony</label>
+        <description>There are no plump women here. What a pity.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>5</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>7</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>8</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>9</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>10</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>11</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>12</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>13</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>14</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>15</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>16</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>17</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>18</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>19</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>20</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>21</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>22</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>23</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>24</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>25</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>26</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>27</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>28</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>29</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>30</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>31</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>32</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>33</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>34</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>35</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>36</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>37</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>38</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>39</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>40</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>41</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>42</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>43</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>44</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>45</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>46</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>47</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>48</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>49</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>50</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>51</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>52</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>53</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>54</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>55</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>56</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>57</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>58</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>59</baseMoodEffect>
+      </li>
+      <li>
+        <label>well-fed women in the colony</label>
+        <description>There are well-fed women in the colony, and the bigger they are, the better.</description>
+        <baseMoodEffect>60</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- Gloating over a fat enemy. +2 to +6 mood (by level: 120 kg +2, 230 kg +3, 460 kg +4, 1500 kg +6) while an enemy in the colony is fatter than the pawn by at least one level
+       (levels: 120 / 230 / 460 / 1500 kg). Needs only RimRound. Rules are in Source/WeightGloat.cs.
+       The stage (text) depends on the weight level of the enemy: 0 = 120 kg, 1 = 230 kg, 2 = 460 kg, 3 = 1500 kg. -->
+  <ThoughtDef>
+    <defName>FC_WeightGloat</defName>
+    <workerClass>ToxicRimRound.ThoughtWorker_WeightGloat</workerClass>
+    <stages>
+      <li><!-- 120 kg -->
+        <label>my enemy got fat</label>
+        <description>My enemy has really let themselves go. Serves them right!</description>
+        <baseMoodEffect>2</baseMoodEffect>
+      </li>
+      <li><!-- 230 kg -->
+        <label>my enemy is a fat pig</label>
+        <description>Look at my enemy, fat as a pig now! Ha ha ha!</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+      <li><!-- 460 kg -->
+        <label>my enemy is a hopeless blob</label>
+        <description>My enemy is a wobbling mountain of lard. What a pathetic sight, and I enjoy every second of it!</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+      <li><!-- 1500 kg -->
+        <label>my enemy is a useless whale</label>
+        <description>My enemy turned into a giant helpless heap of fat. It could not be more humiliating, and I love it!</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+</Defs>

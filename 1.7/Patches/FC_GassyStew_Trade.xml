@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Caravans and settlements may sell the gassy stew: 7~20 pieces. The 20% chance is in FartTrade.cs -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>/Defs/TraderKindDef[starts-with(defName, "Caravan_") or starts-with(defName, "Base_")]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>FC_GassyStew</thingDef>
+        <countRange>7~20</countRange>
+      </li>
+    </value>
+  </Operation>
+</Patch>
