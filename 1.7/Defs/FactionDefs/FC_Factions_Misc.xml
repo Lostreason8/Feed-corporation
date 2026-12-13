@@ -13,10 +13,13 @@
     <canSiege>true</canSiege>
     <canStageAttacks>true</canStageAttacks>
     <leaderTitle>boss</leaderTitle>
+<<<<<<< HEAD
     <basicMemberKind>FC_Gunner</basicMemberKind>
     <fixedLeaderKinds>
       <li>FC_Gunner</li>
     </fixedLeaderKinds>
+=======
+>>>>>>> fc8ce9eb2eaf8f872e22f817656e0bc089bd26e4
     <factionIconPath>World/WorldObjects/Expanding/FC_Chefs</factionIconPath>
     <factionNameMaker>NamerFactionPirate</factionNameMaker>
     <settlementNameMaker>NamerSettlementPirate</settlementNameMaker>
@@ -146,10 +149,13 @@
     <canSiege>true</canSiege>
     <canStageAttacks>true</canStageAttacks>
     <leaderTitle>boss</leaderTitle>
+<<<<<<< HEAD
     <basicMemberKind>FC_Gunner</basicMemberKind>
     <fixedLeaderKinds>
       <li>FC_Gunner</li>
     </fixedLeaderKinds>
+=======
+>>>>>>> fc8ce9eb2eaf8f872e22f817656e0bc089bd26e4
     <factionIconPath>World/WorldObjects/Expanding/FC_Farmers</factionIconPath>
     <factionNameMaker>NamerFactionPirate</factionNameMaker>
     <settlementNameMaker>NamerSettlementPirate</settlementNameMaker>
