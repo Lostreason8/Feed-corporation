@@ -10,7 +10,7 @@
 
 	<ThingDef ParentName="AnimalThingBase">
 		<defName>FC_CakeMonster</defName>
-		<label>Сake monster</label>
+		<label>Cake monster</label>
 		<description>A creature made of dough and sugar, aggressively wants to feed pawns for some unknown reason.</description>
 
 		<statBases>
@@ -100,11 +100,6 @@
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>3.4</drawSize>
 				</bodyGraphicData>
-				<dessicatedBodyGraphicData>
-					<texPath>Things/Pawn/Animal/FC_CakeMonster/Dessicated_FC_CakeMonster</texPath>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>3.4</drawSize>
-				</dessicatedBodyGraphicData>
 			</li>
 		</lifeStages>
 	</PawnKindDef>

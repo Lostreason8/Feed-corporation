@@ -90,11 +90,6 @@
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>0.9</drawSize>
 				</bodyGraphicData>
-				<dessicatedBodyGraphicData>
-					<texPath>Things/Pawn/Animal/FC_Slime/Dessicated_FC_Slime</texPath>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>0.9</drawSize>
-				</dessicatedBodyGraphicData>
 			</li>
 		</lifeStages>
 	</PawnKindDef>

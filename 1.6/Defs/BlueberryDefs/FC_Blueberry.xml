@@ -2,7 +2,7 @@
 <Defs>
 
   <!-- Фиолетовая кожа (ксеноген, добавляется хедиффом) -->
-  <GeneDef>
+  <GeneDef MayRequire="Ludeon.RimWorld.Biotech">
     <defName>FC_BlueberrySkin</defName>
     <label>blueberry skin and hair</label>
     <description>Skin and hair stained deep violet by blueberry juice.</description>

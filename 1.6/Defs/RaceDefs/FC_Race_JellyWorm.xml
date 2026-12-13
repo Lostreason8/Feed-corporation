@@ -89,11 +89,6 @@
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>3.4</drawSize>
 				</bodyGraphicData>
-				<dessicatedBodyGraphicData>
-					<texPath>Things/Pawn/Animal/FC_JellyWorm/Dessicated_FC_JellyWorm</texPath>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>3.4</drawSize>
-				</dessicatedBodyGraphicData>
 			</li>
 		</lifeStages>
 	</PawnKindDef>
