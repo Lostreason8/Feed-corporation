@@ -22,11 +22,7 @@
     <stages>
       <li>
         <capMods>
-<<<<<<< HEAD
           <li><capacity>Moving</capacity><offset>-0.05</offset></li>
-=======
-          <li><capacity>Moving</capacity><offset>-0.1</offset></li>
->>>>>>> fc8ce9eb2eaf8f872e22f817656e0bc089bd26e4
         </capMods>
         <statOffsets>
           <WorkSpeedGlobal>-0.04</WorkSpeedGlobal>
@@ -52,11 +48,7 @@
     <stages>
       <li>
         <capMods>
-<<<<<<< HEAD
           <li><capacity>Moving</capacity><offset>-0.05</offset></li>
-=======
-          <li><capacity>Moving</capacity><offset>-0.1</offset></li>
->>>>>>> fc8ce9eb2eaf8f872e22f817656e0bc089bd26e4
         </capMods>
         <statOffsets>
           <WorkSpeedGlobal>-0.04</WorkSpeedGlobal>

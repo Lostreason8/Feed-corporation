@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 ﻿<?xml version="1.0" encoding="utf-8" ?>
-=======
-<?xml version="1.0" encoding="utf-8" ?>
->>>>>>> fc8ce9eb2eaf8f872e22f817656e0bc089bd26e4
 <Defs>
 
 	<ThingDef ParentName="AnimalThingBase">
@@ -17,11 +13,7 @@
 			<ComfyTemperatureMax>60</ComfyTemperatureMax>
 			<PainShockThreshold>1000</PainShockThreshold>    <!-- не чувствует боли -->
 			<MeleeHitChance>15</MeleeHitChance>
-<<<<<<< HEAD
 			<Wildness>1</Wildness>  <!-- 1 = cannot be tamed -->
-=======
-			<Wildness>0.95</Wildness>
->>>>>>> fc8ce9eb2eaf8f872e22f817656e0bc089bd26e4
 		</statBases>
 
 		<!-- [НАСТРОЙКА] сила откорма за ОДИН удар -->
